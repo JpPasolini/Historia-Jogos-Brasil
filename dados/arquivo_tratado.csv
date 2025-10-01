@@ -1,0 +1,111 @@
+data_nascimento,Genero,frequencia_jogos,plataforma_preferida,compra_originais,jogou_pirata,frequencia_pirataria,motivo_pirataria,pirataria_prejudica,apoio_pirataria,pirataria_offline,idade,faixa_etaria,plataforma_corrigida,plataforma_agrupada,motivo_agrupado,plataforma_categoria
+2005-02-25,Masculino,Diariamente,Computador,1,5,5,Os jogos são muito caros.,2,5,5.0,20.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2007-06-04,Masculino,Diariamente,Computador,5,1,1,Queria testar o jogo antes de decidir se valia a pena comprar.,5,4,3.0,18.0,13-18,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2022-02-22,Não Binerie,Diariamente,Computador,3,5,5,O lule bloqueo o bolza familea,1,5,5.0,3.0,<12,Computador,Computador,Outros,Computador
+2005-01-10,Masculino,Algumas vezes por semana,Computador,2,5,4,Queria testar o jogo antes de decidir se valia a pena comprar.,1,5,3.0,20.0,19-25,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2004-03-08,Prefiro não dizer,Raramente,Celular,1,1,1,,1,1,1.0,21.0,19-25,Celular,Celular,Outros,Celular
+2004-10-27,Masculino,Diariamente,Computador,5,2,1,Os jogos são muito caros.,4,2,1.0,21.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+1995-10-03,Masculino,Raramente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,5,1,Cultura e hábito de consumo na época (todo mundo fazia).,3,4,1.0,30.0,26-35,Console,Console,Cultura e hábito de consumo na época (todo mundo fazia).,Outros
+1977-01-02,Masculino,Raramente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,1,1,Os jogos são muito caros.,5,1,1.0,48.0,36-50,Console,Console,Os jogos são muito caros.,Outros
+2006-08-01,Masculino,Diariamente,Computador,5,5,1,Queria testar o jogo antes de decidir se valia a pena comprar.,5,5,1.0,19.0,19-25,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2001-06-15,Feminino,Raramente,Computador,1,5,1,Os jogos são muito caros.,5,3,1.0,24.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+1997-02-06,Masculino,Diariamente,Computador,3,5,1,Cultura e hábito de consumo na época (todo mundo fazia).,1,5,1.0,28.0,26-35,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2007-09-21,Masculino,Diariamente,Computador,4,5,2,Os jogos são muito caros.,3,4,4.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2005-09-30,Masculino,Diariamente,,3,5,3,Os jogos são muito caros.,4,4,5.0,20.0,19-25,,Outros,Os jogos são muito caros.,Outros
+1980-04-10,Feminino,Raramente,Celular,4,4,1,Os jogos são muito caros.,4,4,4.0,45.0,36-50,Celular,Celular,Os jogos são muito caros.,Celular
+2009-04-27,Feminino,Raramente,Celular,1,1,1,Cultura e hábito de consumo na época (todo mundo fazia).,5,5,1.0,16.0,13-18,Celular,Celular,Cultura e hábito de consumo na época (todo mundo fazia).,Celular
+2006-06-20,Masculino,Raramente,Computador,4,5,1,Os jogos são muito caros.,5,5,3.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2003-07-08,Masculino,Diariamente,Computador,5,5,5,Os jogos são muito caros.,1,5,5.0,22.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2005-09-18,Masculino,Diariamente,Computador,3,5,1,Os jogos são muito caros.,3,5,1.0,20.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2025-10-02,Feminino,Diariamente,Computador,2,5,3,Os jogos são muito caros.,3,5,2.0,0.0,,Computador,Computador,Os jogos são muito caros.,Computador
+2025-06-16,Tesla cybertruck,Diariamente,Computador,1,5,5,"As grandes empresas costumam comprar a atenção, tempo e o foco das massas para impedir as pessoas de pensar sobre a existencia da vida e expandir o reino de cristo na terra - Gengis Khan",1,5,5.0,0.0,,Computador,Computador,Outros,Computador
+2005-11-30,Feminino,Raramente,Celular,2,3,1,Os jogos são muito caros.,4,4,1.0,20.0,19-25,Celular,Celular,Os jogos são muito caros.,Celular
+2007-02-05,Masculino,Diariamente,Computador,4,5,4,Os jogos são muito caros.,1,4,2.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2005-04-20,Feminino,Algumas vezes por semana,Celular,2,5,1,Os jogos são muito caros.,4,3,1.0,20.0,19-25,Celular,Celular,Os jogos são muito caros.,Celular
+2007-05-24,Masculino,Diariamente,Computador,3,3,2,Os jogos são muito caros.,4,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+1998-03-29,Masculino,Algumas vezes por semana,Celular,1,5,1,Os jogos são muito caros.,2,5,4.0,27.0,26-35,Celular,Celular,Os jogos são muito caros.,Celular
+2006-05-13,Masculino,Raramente,Computador,3,5,1,Usei uma vez pq era de graça.,5,1,1.0,19.0,19-25,Computador,Computador,Outros,Computador
+2006-09-05,Masculino,Algumas vezes por semana,Computador,5,5,1,Cultura e hábito de consumo na época (todo mundo fazia).,4,4,4.0,19.0,19-25,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+,Ronaldine guzine,Diariamente,"microondas da deep noir  hb20 2014 2.0 turbo aspirado c16 0,5 valvula",3,3,3,por conta do lula por ter desavalorizado minha caroça e meu omega turbo aspirado 1975 a disel com levantamento a jato,3,3,3.0,,,"microondas da deep noir  hb20 2014 2.0 turbo aspirado c16 0,5 valvula",Outros,Outros,Outros
+2002-11-21,Masculino,Algumas vezes por semana,Celular,3,5,5,Queria testar o jogo antes de decidir se valia a pena comprar.,5,5,5.0,23.0,19-25,Celular,Celular,Queria testar o jogo antes de decidir se valia a pena comprar.,Celular
+2000-10-30,Masculino,Raramente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",3,5,2,Os jogos são muito caros.,3,5,1.0,25.0,19-25,Console,Console,Os jogos são muito caros.,Outros
+2004-01-26,Masculino,Diariamente,Computador,4,5,2,Queria testar o jogo antes de decidir se valia a pena comprar.,1,4,3.0,21.0,19-25,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2006-09-25,Masculino,Diariamente,Computador,3,4,3,Os jogos são muito caros.,2,4,4.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2004-04-11,Masculino,Diariamente,Celular,2,5,5,Os jogos são muito caros.,1,5,4.0,21.0,19-25,Celular,Celular,Os jogos são muito caros.,Celular
+2009-09-15,Masculino,Diariamente,Celular,1,5,5,Os jogos são muito caros.,1,5,3.0,16.0,13-18,Celular,Celular,Os jogos são muito caros.,Celular
+,Feminino,Diariamente,Computador,5,5,5,Os jogos são muito caros.,1,5,5.0,,,Computador,Computador,Os jogos são muito caros.,Computador
+2009-03-05,Masculino,Diariamente,Computador,2,5,3,Os jogos são muito caros.,5,5,5.0,16.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2012-10-17,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,2,5,5.0,13.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+1995-12-21,Masculino,Diariamente,Computador,3,5,3,Os jogos são muito caros.,2,5,3.0,30.0,26-35,Computador,Computador,Os jogos são muito caros.,Computador
+2009-12-09,Masculino,Diariamente,Computador,2,5,3,"Muitas vezes não tenho dinheiro para comprar, sou menor de idade e não tenho nenhuma renda financeira, então acabo indo aos jogos piratas, mas sempre que possível eu compro os jogos",5,4,5.0,16.0,13-18,Computador,Computador,Outros,Computador
+2008-06-30,Masculino,Diariamente,Computador,1,5,5,Os jogos são muito caros.,5,3,3.0,17.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2009-02-25,Masculino,Diariamente,Computador,5,5,2,Queria testar o jogo antes de decidir se valia a pena comprar.,5,3,2.0,16.0,13-18,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2005-05-28,Feminino,Algumas vezes por semana,Computador,2,4,2,Os jogos são muito caros.,1,4,1.0,20.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2008-06-05,Feminino,Algumas vezes por semana,Celular,1,5,2,Cultura e hábito de consumo na época (todo mundo fazia).,5,3,1.0,17.0,13-18,Celular,Celular,Cultura e hábito de consumo na época (todo mundo fazia).,Celular
+1994-03-16,Masculino,Diariamente,Computador,5,5,1,Os jogos são muito caros.,3,5,4.0,31.0,26-35,Computador,Computador,Os jogos são muito caros.,Computador
+2008-05-20,Masculino,Diariamente,Computador,3,4,4,Os jogos são muito caros.,2,3,1.0,17.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2008-11-01,Masculino,Diariamente,Computador,5,1,1,,5,1,1.0,17.0,13-18,Computador,Computador,Outros,Computador
+2007-06-01,Masculino,Raramente,Computador,4,5,1,Os jogos são muito caros.,5,3,4.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2004-04-04,Masculino,Diariamente,Computador,3,5,1,Os jogos são muito caros.,1,5,4.0,21.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2007-04-03,Masculino,Raramente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,2,1,Cultura e hábito de consumo na época (todo mundo fazia).,5,3,1.0,18.0,13-18,Console,Console,Cultura e hábito de consumo na época (todo mundo fazia).,Outros
+2025-08-15,Masculino,Raramente,Celular,5,5,5,Os jogos são muito caros.,5,5,5.0,0.0,,Celular,Celular,Os jogos são muito caros.,Celular
+2222-12-22,Masculino,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,5,1,Os jogos são muito caros.,5,5,1.0,-197.0,,Console,Console,Os jogos são muito caros.,Outros
+2025-05-31,Masculino,Diariamente,Celular,1,5,5,Os jogos são muito caros.,5,5,3.0,0.0,,Celular,Celular,Os jogos são muito caros.,Celular
+2007-03-19,Masculino,Raramente,Celular,2,3,2,Os jogos são muito caros.,4,3,3.0,18.0,13-18,Celular,Celular,Os jogos são muito caros.,Celular
+2007-04-16,Masculino,Diariamente,Computador,2,5,2,Queria testar o jogo antes de decidir se valia a pena comprar.,1,5,4.0,18.0,13-18,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2006-10-25,Masculino,Algumas vezes por semana,Computador,4,3,2,Os jogos são muito caros.,1,5,3.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2006-10-02,Masculino,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",3,5,2,Queria testar o jogo antes de decidir se valia a pena comprar.,2,5,5.0,19.0,19-25,Console,Console,Queria testar o jogo antes de decidir se valia a pena comprar.,Outros
+2010-03-10,Feminino,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,3,1,O jogo não estava disponível oficialmente no meu país.,3,1,5.0,15.0,13-18,Console,Console,O jogo não estava disponível oficialmente no meu país.,Outros
+2006-06-21,Masculino,Diariamente,Computador,3,3,3,Os jogos são muito caros.,4,5,4.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2008-05-12,Prefiro não dizer,Algumas vezes por semana,Computador,2,1,5,Cultura e hábito de consumo na época (todo mundo fazia).,1,5,1.0,17.0,13-18,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2010-07-29,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,4,5,3.0,15.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2007-05-15,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2006-03-31,Masculino,Diariamente,Computador,2,5,5,Os jogos são muito caros.,3,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2025-02-20,Me identifico como um caminhao mercedes 1113,Diariamente,Na multimidia do meu fiat uno,1,5,5,Hoje em dia eu nao compro mais nada pq na multimidia do uno nao roda nenhum jogo a 60 fps,1,5,5.0,0.0,,Na multimidia do meu fiat uno,Outros,Outros,Outros
+2004-06-30,Masculino,Diariamente,Computador,5,5,5,Os jogos são muito caros.,5,5,5.0,21.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2002-02-22,Masculino,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",3,1,5,Queria testar o jogo antes de decidir se valia a pena comprar.,4,3,1.0,23.0,19-25,Console,Console,Queria testar o jogo antes de decidir se valia a pena comprar.,Outros
+2011-06-03,Masculino,Diariamente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",5,1,1,Os jogos são muito caros.,5,5,,14.0,13-18,Console,Console,Os jogos são muito caros.,Outros
+2006-03-09,Masculino,Diariamente,Computador,2,5,5,Os jogos são muito caros.,4,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2008-05-05,Masculino,Diariamente,Computador,3,3,3,Os jogos são muito caros.,4,5,5.0,17.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2007-08-15,Feminino,Raramente,Celular,1,1,5,Queria testar o jogo antes de decidir se valia a pena comprar.,4,5,1.0,18.0,13-18,Celular,Celular,Queria testar o jogo antes de decidir se valia a pena comprar.,Celular
+2004-11-26,Masculino,Diariamente,Computador,5,5,5,Os jogos são muito caros.,5,5,5.0,21.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2009-09-09,Prefiro não dizer,Diariamente,Computador,5,5,5,Os jogos são muito caros.,5,5,5.0,16.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2008-06-03,Masculino,Diariamente,Computador,3,3,3,Os jogos são muito caros.,5,4,4.0,17.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2004-02-09,Masculino,,Computador,1,5,5,Cultura e hábito de consumo na época (todo mundo fazia).,1,5,3.0,21.0,19-25,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2008-08-03,Masculino,Diariamente,Computador,4,4,2,Queria testar o jogo antes de decidir se valia a pena comprar.,4,4,3.0,17.0,13-18,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2019-06-05,Gay,Algumas vezes por semana,Tablet da minha tia,1,1,1,Os jogos são muito caros.,1,1,1.0,6.0,<12,Tablet da minha tia,Outros,Os jogos são muito caros.,Outros
+2001-02-27,Feminino,Algumas vezes por semana,Computador,4,5,5,Cultura e hábito de consumo na época (todo mundo fazia).,2,5,2.0,24.0,19-25,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2000-02-20,Feminino,Raramente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",2,4,2,O jogo não estava disponível oficialmente no meu país.,3,3,2.0,25.0,19-25,Console,Console,O jogo não estava disponível oficialmente no meu país.,Outros
+2003-08-03,Masculino,Diariamente,Computador,2,5,5,Os jogos são muito caros.,5,5,4.0,22.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2000-02-20,Masculino,Raramente,Computador,1,3,2,Cultura e hábito de consumo na época (todo mundo fazia).,4,4,2.0,25.0,19-25,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2001-01-31,Prefiro não dizer,Diariamente,Celular,5,5,5,O jogo não estava disponível oficialmente no meu país.,1,5,5.0,24.0,19-25,Celular,Celular,O jogo não estava disponível oficialmente no meu país.,Celular
+2006-06-03,Masculino,Diariamente,Computador,5,5,4,Os jogos são muito caros.,4,3,2.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2022-07-30,Prefiro não dizer,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",2,5,4,Queria testar o jogo antes de decidir se valia a pena comprar.,2,1,3.0,3.0,<12,Console,Console,Queria testar o jogo antes de decidir se valia a pena comprar.,Outros
+2006-07-03,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2001-01-30,Feminino,Diariamente,Computador,5,1,5,Os jogos são muito caros.,5,5,1.0,24.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2012-12-12,"Esse pergunte nãe é necessarie, isse pode ofender outres pessoes",Raramente,Celular,5,5,5,Culpa do Bolsonaro lixo #elenão,1,5,5.0,13.0,13-18,Celular,Celular,Outros,Celular
+2024-04-26,Feminino,Diariamente,Celular,5,5,5,O jogo não estava disponível oficialmente no meu país.,3,2,4.0,1.0,<12,Celular,Celular,O jogo não estava disponível oficialmente no meu país.,Celular
+2006-07-03,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+2015-06-22,Masculino,Diariamente,Computador,1,5,5,Cultura e hábito de consumo na época (todo mundo fazia).,1,5,5.0,10.0,<12,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+2022-04-20,Masculino,Diariamente,Celular,2,3,3,Queria testar o jogo antes de decidir se valia a pena comprar.,5,2,1.0,3.0,<12,Celular,Celular,Queria testar o jogo antes de decidir se valia a pena comprar.,Celular
+2007-06-02,Masculino,,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2010-12-21,Masculino,Diariamente,Computador,5,5,5,Os jogos são muito caros.,1,3,4.0,15.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2013-05-03,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,12.0,<12,Computador,Computador,Os jogos são muito caros.,Computador
+,Masculino,Algumas vezes por semana,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",3,5,1,"Nao tenho dinheiro pra comprar jogos, tenho mais no que gastar",3,5,1.0,,,Console,Console,Outros,Outros
+2015-12-15,Masculino,Diariamente,"Console (PlayStation, Xbox, Nintendo, Steam Deck e etc.)",1,3,1,Queria testar o jogo antes de decidir se valia a pena comprar.,5,5,1.0,10.0,<12,Console,Console,Queria testar o jogo antes de decidir se valia a pena comprar.,Outros
+,Efootball,Raramente,Efootball ,1,5,5,Eu quero injetar no efootball,1,5,5.0,,,Efootball ,Outros,Outros,Outros
+2026-04-26,Masculino,Diariamente,Celular,3,4,1,Os jogos são muito caros.,3,3,5.0,-1.0,,Celular,Celular,Os jogos são muito caros.,Celular
+2014-04-26,Masculino,Diariamente,Computador,5,5,5,Queria testar o jogo antes de decidir se valia a pena comprar.,1,1,5.0,11.0,<12,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+,Feminino,Diariamente,Celular,3,2,4,Os jogos são muito caros.,4,4,1.0,,,Celular,Celular,Os jogos são muito caros.,Celular
+2006-01-01,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+1978-02-10,Masculino,Diariamente,Computador,5,5,5,Queria testar o jogo antes de decidir se valia a pena comprar.,5,1,1.0,47.0,36-50,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2000-02-20,Feminino,Algumas vezes por semana,Celular,3,5,2,O jogo não estava disponível oficialmente no meu país.,3,2,4.0,25.0,19-25,Celular,Celular,O jogo não estava disponível oficialmente no meu país.,Celular
+2007-11-03,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2000-02-24,Feminino,Algumas vezes por semana,Computador,3,4,2,Queria testar o jogo antes de decidir se valia a pena comprar.,4,3,2.0,25.0,19-25,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
+2006-06-28,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,19.0,19-25,Computador,Computador,Os jogos são muito caros.,Computador
+,Atiti bixera,Raramente,Atitus porcaria de faculdade,1,1,1,###Lula2026,1,1,1.0,,,Atitus porcaria de faculdade,Outros,Outros,Outros
+2007-05-03,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2007-12-29,Masculino,Diariamente,Computador,3,5,5,Os jogos são muito caros.,5,5,5.0,18.0,13-18,Computador,Computador,Os jogos são muito caros.,Computador
+2017-05-05,Feminino,Algumas vezes por semana,Celular,5,5,1,Cultura e hábito de consumo na época (todo mundo fazia).,5,4,3.0,8.0,<12,Celular,Celular,Cultura e hábito de consumo na época (todo mundo fazia).,Celular
+2000-02-20,Feminino,Algumas vezes por semana,Computador,3,4,2,Cultura e hábito de consumo na época (todo mundo fazia).,4,3,2.0,25.0,19-25,Computador,Computador,Cultura e hábito de consumo na época (todo mundo fazia).,Computador
+1997-07-26,Feminino,Diariamente,Computador,5,3,5,Queria testar o jogo antes de decidir se valia a pena comprar.,1,2,3.0,28.0,26-35,Computador,Computador,Queria testar o jogo antes de decidir se valia a pena comprar.,Computador
